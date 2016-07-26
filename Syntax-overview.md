@@ -26,6 +26,7 @@ Within a piped statement you can mix program invocations and lua function calls.
 Code | Lua | Meaning
 --- | --- | ---
 `end` | `end` | Ending a block
+`else` | `else` | Else branch
 `if ( i < j )` | `if i < j then` | *if* clause
 `for i,j in ipairs(arr)` | `for i,j in ipairs(arr) do` | *for* loop
 `while ( i < j )` | `while i < j do` | *while* loop
